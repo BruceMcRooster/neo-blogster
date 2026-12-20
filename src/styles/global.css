@@ -177,7 +177,12 @@ figure.quote figcaption {
 }
 
 figure.quote figcaption::before {
-  content: "— ";
+  /* 
+  horizontal bar, alternatively named "quotation dash",
+  followed by a narrow no-break space.
+  Based on discussion here: https://english.stackexchange.com/a/59320
+  */
+  content: "\2015\202F";
 }
 
 ul {
